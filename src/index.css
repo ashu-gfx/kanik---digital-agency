@@ -1,0 +1,30 @@
+@import url('https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@300;400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Instrument Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, monospace;
+
+  --color-primary: #1B1D1F;
+  --color-secondary: #141618;
+  --color-accent: #1B1D1F;
+  --color-muted: #777777;
+  --color-border: #EAEAEA;
+  --color-surface: #F9F9F9;
+}
+
+@layer base {
+  body {
+    @apply font-sans bg-white text-primary antialiased;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-sans font-semibold tracking-tight;
+  }
+}
+
+@layer utilities {
+  .clip-up {
+    clip-path: inset(100% 0 0 0);
+  }
+}
